@@ -1,3 +1,7 @@
 Initial Module design details
 Adding database skill details and error-handling logic
+<<<<<<< HEAD
 Adding Optimization notes related to book search functionality
+=======
+Fine calculation logic and related notes
+>>>>>>> feature-fine-calculation
