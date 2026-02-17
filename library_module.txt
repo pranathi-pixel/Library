@@ -1,2 +1,3 @@
 Initial Module design details
 Adding database skill details and error-handling logic
+Adding Optimization notes related to book search functionality
